@@ -1,0 +1,8 @@
+- [[Home|Home]]
+- [[Architecture|Architecture]]
+  - [[Features|Features]]
+    - [[Command Palette|Features#Command-Palette]]
+    - [[Theme Toggle|Features#Theme-Toggle]]
+  - [[Content Management|Content-Management]]
+- [[Getting Started|Getting-Started]]
+- [[For Agents|For-Agents]]
