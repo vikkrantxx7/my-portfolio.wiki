@@ -1,16 +1,18 @@
 ## System Design
-The project is built on TanStack Start for SSR, routing, and data management.
 
-## Project Structure
-- `/src/components`: UI components.
-- `/src/content`: Content data, types, and validation.
-- `/src/features`: Feature-specific logic.
-- `/src/routes`: Route definitions.
-- `/src/widgets`: Reusable widgets.
+The portfolio uses a modern, server-side rendered approach powered by TanStack Start and Vite.
+
+### Core Components
+
+- **Router**: TanStack Router handles client-side and server-side routing.
+- **Styling**: Tailwind CSS is used for utility-first styling, with Radix UI providing accessible primitives.
+- **Content**: MDX allows for rich content creation, used for case studies and blog posts.
+- **State Management**: TanStack Query manages asynchronous server state.
 
 ```mermaid
-flowchart LR
-  A[TanStack Router] --> B[Components]
-  B --> C[Widgets]
-  B --> D[Features]
+flowchart TD
+  Client --> Router[TanStack Router]
+  Router --> Server[TanStack Start Server]
+  Server --> UI[React Components]
+  UI --> Content[MDX Content]
 ```
