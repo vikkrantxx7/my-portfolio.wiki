@@ -1,5 +1,5 @@
 - [[Home|Home]]
 - [[Architecture|Architecture]]
-- [[Configuration|Configuration]]
-- [[Contributing|Contributing]]
+- [[Content|Content]]
+- [[Getting Started|Getting-Started]]
 - [[For Agents|For-Agents]]

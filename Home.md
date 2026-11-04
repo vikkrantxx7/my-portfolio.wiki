@@ -1,18 +1,11 @@
-## Project Overview
+## Overview
 
-This project is a personal portfolio website built to showcase projects and resume, with a focus on fast loading and a modern tech stack.
+This is a portfolio website built with modern web technologies.
 
-## Technology Stack
+## Tech Stack
 
-- **Framework**: React 19, TanStack Start
-- **Build Tool**: Vite 8
-- **Styling**: Tailwind CSS
-- **UI Components**: Radix UI, Lucide React
-- **Content**: MDX support
-- **PWA**: vite-plugin-pwa
-
-## Key Features
-
-- Incremental development with functional requirements.
-- Test-Driven Development (TDD) approach.
-- Built with Lovable for rapid development and syncing.
+- React 19
+- TanStack Router & Start
+- Vite
+- Tailwind CSS
+- MDX
