@@ -1,5 +1,1 @@
 - [[Home|Home]]
-- [[Architecture|Architecture]]
-- [[Content|Content]]
-- [[Getting Started|Getting-Started]]
-- [[For Agents|For-Agents]]
