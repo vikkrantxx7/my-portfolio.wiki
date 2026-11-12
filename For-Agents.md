@@ -1,6 +1,1 @@
-For AI agents.
-
-## AGENTS.md
-...
-## llms.txt
-...
+These pages provide compact documentation indexes for AI coding agents.
