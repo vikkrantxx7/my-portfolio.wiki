@@ -1,14 +1,10 @@
+Welcome to my portfolio! This project is a server-rendered, content-driven portfolio designed to showcase professional experience, projects, engineering notes, and a resume. Built for speed and accessibility, it features a responsive single-page home experience, shareable case studies, a robust blog, and an installable offline-capable shell.
+
 ## Overview
 
-my-portfolio is a server-rendered, content-driven portfolio for presenting professional experience, projects, engineering notes, and a resume. Built as a responsive single-page experience, it features shareable project/blog pages, accessible navigation, dark/light themes, and an installable offline shell.
+- **Responsive Design**: Optimized for desktop and mobile.
+- **Content-Driven**: Uses typed TypeScript data and MDX for easy content management.
+- **SSR/SSG**: Built with TanStack Start and Vite for high performance.
+- **Offline Support**: Installable as a PWA.
 
-The site relies on typed local content—no database or backend API required.
-
-## Features
-
-- **Home**: Profile hero, experience, timeline, blog, and contact links.
-- **Projects**: Case studies with architecture diagrams.
-- **Blog**: Tag-filtered MDX articles.
-- **Resume**: In-app viewer with HTML/PDF fallback and zoom controls.
-- **UX**: Command palette (Ctrl/Cmd+K), scroll restoration, and shareable achievement links.
-- **Preferences**: Light/dark mode and offline support via service worker.
+For more details on the functional experience, see the [[Functional Guide|Functional-Guide]].
