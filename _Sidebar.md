@@ -1,8 +1,1 @@
 - [[Home|Home]]
-- [[Technical Architecture|Technical-Architecture]]
-  - [[Content Pipeline|Content-Pipeline]]
-    - [[Data Validation|Data-Validation]]
-- [[Functional Guide|Functional-Guide]]
-- [[For Agents|For-Agents]]
-  - [[AGENTS.md|AGENTS.md]]
-  - [[llms.txt|llms.txt]]
