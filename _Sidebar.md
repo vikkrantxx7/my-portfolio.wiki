@@ -1,1 +1,4 @@
 - [[Home|Home]]
+- [[Architecture|Architecture]]
+  - [[Project Structure|Architecture#Project-Structure]]
+- [[Getting Started|Getting-Started]]
