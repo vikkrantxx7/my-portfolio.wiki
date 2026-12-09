@@ -1,4 +1,7 @@
 - [[Home|Home]]
 - [[Architecture|Architecture]]
-  - [[Project Structure|Architecture#Project-Structure]]
 - [[Getting Started|Getting-Started]]
+- [[API Reference|API-Reference]]
+  - [[Authentication|API-Reference#Authentication]]
+- [[Contributing|Contributing]]
+- [[For Agents|For-Agents]]

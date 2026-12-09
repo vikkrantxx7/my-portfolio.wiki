@@ -1,20 +1,6 @@
-## Contributing Guidelines
+## Contributing
 
-This project follows a story-based development approach. 
-
-1. **Plan**: Define functional requirements and acceptance criteria for new features.
-2. **Develop**: Implement features using a Test-Driven Development (TDD) approach.
-3. **Review**: Features are reviewed before final integration.
-
-### Running Locally
-
-```sh
-npm install
-npm run dev
-```
-
-### Running Tests
-
-```sh
-npm run test
-```
+1. Follow repository guidance in `AGENTS.md`.
+2. Add/update tests alongside behavior changes.
+3. Run focused tests, lint, and build checks.
+4. Use the documentation maintainer skill for doc updates.
