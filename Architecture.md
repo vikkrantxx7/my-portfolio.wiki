@@ -1,19 +1,27 @@
-## Architecture
+## System Design
 
-The portfolio uses a server-rendered, typed, content-driven architecture based on React 19 and TanStack Start.
-
-## Content Pipeline
-
-Content is defined as typed TypeScript data and MDX.
+The portfolio is a static-content, server-rendered application. React components render typed content; TanStack Start provides server rendering and file-based routing; Vite and Nitro build the server and client output.
 
 ```mermaid
-flowchart LR
-  A[Data/MDX] --> B[Vite/Nitro]
-  B --> C[SSR Output]
+flowchart TD
+  A[src/content] --> B[TanStack Router]
+  B --> C[Page Widgets]
+  B --> D[Shared UI/Features]
+  C --> E[SSR HTML/Client]
+  D --> E
+  E --> F[Vite + Nitro]
+  F --> G[Client Assets/Server Output]
 ```
 
-## Key Design Decisions
+## Technology Stack
 
-- **No Database**: Content is centralized in `src/content/`.
-- **File-based Routing**: Using TanStack Router for history-aware navigation.
-- **SSR with Nitro**: Improves performance and SEO.
+| Area | Implementation |
+|---|---|
+| Application | React 19, TypeScript, TanStack Start, TanStack Router |
+| Rendering/Bundling | SSR with Vite and Nitro |
+| Styling | Tailwind CSS 4, CSS variables |
+| Content | Typed TypeScript data + MDX |
+| UI | Radix UI, Lucide, Motion |
+| Quality/CI | Biome, Bun, GitHub Actions |
+
+See [technical-guide.md](https://github.com/vikkrantxx7/my-portfolio/blob/main/docs/technical-guide.md) for detailed routing, content pipelines, and feature behavior.

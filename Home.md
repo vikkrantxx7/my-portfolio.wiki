@@ -1,27 +1,10 @@
-This is a server-rendered, content-driven portfolio for professional experience, projects, engineering notes, and a resume.
+The My Portfolio documentation describes a server-rendered, content-driven portfolio built with React 19, TypeScript, TanStack Start, and TanStack Router. The site is designed for presenting professional experience, selected projects, engineering notes, and a resume with dark/light themes and offline support.
 
-## Overview
+## Key Features
 
-The portfolio application features:
-- A responsive home experience.
-- Shareable project and blog pages.
-- Accessible navigation.
-- Dark/light themes.
-- An installable offline shell.
-
-## Core Capabilities
-
-- **Home (`/`)** — Profile hero, strengths, metrics, gallery, career timeline, engineering notes, contact links.
-- **Projects (`/projects/:slug`)** — Case studies with architecture diagrams and sources.
-- **Blog (`/blog`, `/blog/:slug`)** — Registered MDX articles with filtering.
-- **Resume** — In-app viewer with HTML/PDF fallback and zoom controls.
-
-## Technology Stack
-
-| Area | Implementation |
-|---|---|
-| Application | React 19, TypeScript, TanStack Start, TanStack Router |
-| Rendering/Bundling | SSR with Vite and Nitro |
-| Styling | Tailwind CSS 4, component-local CSS |
-| Content | Typed TypeScript data and MDX |
-| UI | Radix UI, Lucide, Motion |
+- **Home Experience**: Profile hero, strengths, metrics, career timeline, engineering lab, and contact links.
+- **Projects**: Evidence-backed case studies with architecture diagrams and previous/next navigation.
+- **Blog**: Registered MDX articles with tag filtering and reading metadata.
+- **Resume Viewer**: In-app viewer with HTML/PDF fallback and paper/dark modes.
+- **Discovery**: Command palette, scroll restoration, and shareable achievement links.
+- **Performance**: Persistent theme, offline support (PWA), and optimized assets.

@@ -1,3 +1,5 @@
+These pages provide compact documentation indexes for AI coding agents.
+
 ## AGENTS.md
 
 You can add this to your repository root as `AGENTS.md` to give AI coding agents quick access to project documentation.
@@ -5,40 +7,34 @@ You can add this to your repository root as `AGENTS.md` to give AI coding agents
 ```
 # My Portfolio
 
-> A portfolio application built with React and TypeScript.
+> A server-rendered, content-driven portfolio for professional experience, projects, and resume.
 > Wiki: https://github.com/vikkrantxx7/my-portfolio/wiki
 
 To read any page, append the slug to the base URL:
   https://github.com/vikkrantxx7/my-portfolio/wiki/{Page-Slug}
-To jump to a section within a page:
-  https://github.com/vikkrantxx7/my-portfolio/wiki/{Page-Slug}#{Section-Slug}
+
+IMPORTANT: Read the relevant wiki page before making changes to related code.
 
 ## Page Index
 
-|Home: Project overview and quick links
-|Architecture: System design and key decisions
-|Getting-Started: Setup and installation guide
-|API-Reference: REST API documentation
-|  API-Reference#Authentication: Authentication flow
-|Contributing: Contributing guidelines
-|For-Agents: Agent-specific documentation
+|Home: Overview and features
+|Architecture: System design and stack
+|  Content-Management: Content typing, MDX, and site data
+|    Content-Management#Template-Customization: Rebranding and customization
 ```
 
 ## llms.txt
 
-You can serve this at `yoursite.com/llms.txt` or include it in your repository to help LLMs discover your documentation.
+You can serve this at `vikrantfullstack.in/llms.txt` or include it in your repository to help LLMs discover your documentation.
 
 ```
 # My Portfolio
 
-> A portfolio application built with React and TypeScript.
+> A server-rendered, content-driven portfolio for professional experience, projects, and resume.
 
 ## Wiki Pages
 
-- [Home](https://github.com/vikkrantxx7/my-portfolio/wiki/Home): Project overview
-- [Architecture](https://github.com/vikkrantxx7/my-portfolio/wiki/Architecture): System design
-- [Getting Started](https://github.com/vikkrantxx7/my-portfolio/wiki/Getting-Started): Setup guide
-- [API Reference](https://github.com/vikkrantxx7/my-portfolio/wiki/API-Reference): REST API reference
-- [Contributing](https://github.com/vikkrantxx7/my-portfolio/wiki/Contributing): Contributing guidelines
-- [For Agents](https://github.com/vikkrantxx7/my-portfolio/wiki/For-Agents): Agent index
+- [Home](https://github.com/vikkrantxx7/my-portfolio/wiki/Home): Overview and features
+- [Architecture](https://github.com/vikkrantxx7/my-portfolio/wiki/Architecture): System design and stack
+- [Content Management](https://github.com/vikkrantxx7/my-portfolio/wiki/Content-Management): Content typing, MDX, and site data
 ```
