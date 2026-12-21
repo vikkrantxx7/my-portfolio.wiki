@@ -1,20 +1,19 @@
-## Content Model
+## Managing Content
 
-The site is driven by typed local content, not a database or backend API.
+Content is managed through typed TypeScript data and MDX articles. This centralized approach simplifies rebranding and updates.
 
-- `src/content/data.ts`: Typed portfolio data (profile, snapshots, experience, projects, skills, lab).
-- `src/content/site.ts`: Site identity, URLs, page titles/descriptions.
-- `src/content/case-studies/`: MDX case-study bodies.
-- `src/content/blog/`: MDX blog articles.
+### Key Files
 
-Content is validated by `validateContent()` in `src/content/validate.ts`, which ensures data consistency, uniqueness, and completeness. Content tests ensure these validators pass.
+- `src/content/data.ts`: Portfolio data (projects, experiences).
+- `src/content/site.ts`: Site-wide metadata.
+- `src/content/blog/`: MDX articles.
+- `src/content/case-studies/`: Case study MDX content.
 
-## Template Customization
+## Rebranding Checklist
 
-Follow the rebranding checklist in [TEMPLATE.md](https://github.com/vikkrantxx7/my-portfolio/blob/main/TEMPLATE.md):
+To rebrand the site:
 
-1. **Identity**: Update `src/content/data.ts` and `src/content/site.ts`.
-2. **Assets**: Replace `public/resume.pdf`, icons in `public/`, and `src/assets/og-banner.jpg`.
-3. **Styles**: Update brand colours and fonts in `src/styles.css`.
-4. **Case Studies**: Follow the MDX workflow described in `TEMPLATE.md` to add new case studies.
-5. **Resume**: Keep `src/content/data.ts` and `public/resume.html` in sync. Run `src/content/resume.test.ts`.
+1. Update `src/content/data.ts` and `src/content/site.ts`.
+2. Replace assets in `public/` (resume, icons, favicon).
+3. Update artwork mappings and MDX.
+4. Follow [TEMPLATE.md](https://github.com/vikkrantxx7/my-portfolio/blob/main/TEMPLATE.md) for detailed steps.

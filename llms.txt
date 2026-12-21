@@ -1,15 +1,17 @@
-You can serve this at `yoursite.com/llms.txt` or include it in your repository to help LLMs discover your documentation.
+## llms.txt
+
+You can serve this at `vikkrantxx7.github.io/llms.txt` or include it in your repository to help LLMs discover your documentation.
 
 ```
-# my-portfolio
+# My Portfolio
 
-> A server-rendered, content-driven portfolio for professional experience.
+> A modern portfolio built with React and Vite.
 
 ## Wiki Pages
 
 - [Home](https://github.com/vikkrantxx7/my-portfolio/wiki/Home): Project overview
 - [Architecture](https://github.com/vikkrantxx7/my-portfolio/wiki/Architecture): System design
-- [Tech-Stack](https://github.com/vikkrantxx7/my-portfolio/wiki/Tech-Stack): Technologies used
-- [Getting-Started](https://github.com/vikkrantxx7/my-portfolio/wiki/Getting-Started): Setup and installation
-- [Content-and-Template-Guide](https://github.com/vikkrantxx7/my-portfolio/wiki/Content-and-Template-Guide): Rebranding and content authoring
+- [Features & Widgets](https://github.com/vikkrantxx7/my-portfolio/wiki/Features-Widgets): Key features and widgets
+- [Content Management](https://github.com/vikkrantxx7/my-portfolio/wiki/Content-Management): Managing content
+- [Getting Started](https://github.com/vikkrantxx7/my-portfolio/wiki/Getting-Started): Setup guide
 ```

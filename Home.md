@@ -1,10 +1,20 @@
-The My Portfolio documentation describes a server-rendered, content-driven portfolio built with React 19, TypeScript, TanStack Start, and TanStack Router. The site is designed for presenting professional experience, selected projects, engineering notes, and a resume with dark/light themes and offline support.
+## Overview
+
+A modern, content-driven portfolio for presenting professional experience, projects, engineering notes, and a resume.
+
+Built with React, TypeScript, and TanStack Start, the site provides a responsive, accessible, and theme-aware single-page application.
 
 ## Key Features
 
-- **Home Experience**: Profile hero, strengths, metrics, career timeline, engineering lab, and contact links.
-- **Projects**: Evidence-backed case studies with architecture diagrams and previous/next navigation.
-- **Blog**: Registered MDX articles with tag filtering and reading metadata.
-- **Resume Viewer**: In-app viewer with HTML/PDF fallback and paper/dark modes.
-- **Discovery**: Command palette, scroll restoration, and shareable achievement links.
-- **Performance**: Persistent theme, offline support (PWA), and optimized assets.
+- **Project Case Studies:** Evidence-backed insights with architecture diagrams.
+- **Blog:** MDX articles with tag filtering and reading metadata.
+- **Resume Viewer:** In-app HTML/PDF viewer with zoom and paper/dark modes.
+- **Navigation:** Command palette (Ctrl+K), shareable links, and history-aware scrolling.
+- **Performance:** SSR-ready, offline support via service worker, and theme persistence.
+
+## Technology Stack
+
+- **Application:** React 19, TanStack Start/Router.
+- **Styling:** Tailwind CSS 4.
+- **Content:** TypeScript data and MDX.
+- **Quality:** Biome, Vitest, Testing Library.

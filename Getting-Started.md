@@ -1,18 +1,25 @@
 ## Prerequisites
 
-- [Bun]((bun.sh/redacted) installed.
+- [Bun]((bun.sh/redacted) (latest version)
 
 ## Installation
 
-1. Clone the repository.
-2. Run `bun install --frozen-lockfile`.
-3. Run `bun run dev` to start the development server.
+1. Clone the repository:
+   ```sh
+   git clone <repository-url>
+   ```
+2. Install dependencies:
+   ```sh
+   bun install --frozen-lockfile
+   ```
+3. Run development server:
+   ```sh
+   bun run dev
+   ```
 
-## Development Commands
+## Testing and Build
 
-| Command | Description |
-|---|---|
-| `bun run dev` | Start development server |
-| `bun run lint` | Run Biome lint |
-| `bun run test` | Run Vitest |
-| `bun run build` | Build for production |
+- **Linting:** `bun run lint`
+- **Tests:** `bun run test` (uses Vitest)
+- **Build:** `bun run build`
+- **Preview:** `bun run preview`
