@@ -1,14 +1,10 @@
-## Project Configuration
+## Rebranding Guide
 
-Key files managing the project build and development environment:
+To rebrand the portfolio, follow these steps:
 
-- `vite.config.ts`: Configures Vite plugins, including TanStack Start and PWA support.
-- `tsconfig.json`: TypeScript configuration for the project, using `ES2022` and `Bundler` resolution.
-- `package.json`: Manages dependencies, scripts (lint, test, build), and project settings.
-- `mdx.config.ts`: Configuration for MDX processing.
+1. **(redacted) Update `src/content/data.ts` and `src/content/site.ts` with your profile information, links, and site metadata.
+2. **Assets:** Replace public assets in `public/` (resume, icons, manifest) and `src/assets/` (OG banner).
+3. **Robots:** Update the sitemap URL in `public/robots.txt`.
+4. **Styles:** Adjust branding colors in `src/styles.css`.
 
-<details>
-<summary>Vite Config Details</summary>
-
-Configures TanStack Start server entry and Vite plugins like `mdxPlugin` and `VitePWA`.
-</details>
+See the [[Template guide|https://github.com/vikkrantxx7/my-portfolio/blob/main/TEMPLATE.md]] for the full rebranding checklist.

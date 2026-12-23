@@ -1,20 +1,17 @@
 ## Overview
 
-A modern, content-driven portfolio for presenting professional experience, projects, engineering notes, and a resume.
+A server-rendered, content-driven portfolio for presenting professional experience, selected projects, engineering notes, and a resume. Built as a responsive single-page home experience with shareable project and blog pages, accessible navigation, dark/light themes, and an installable offline shell.
 
-Built with React, TypeScript, and TanStack Start, the site provides a responsive, accessible, and theme-aware single-page application.
+### Key Features
 
-## Key Features
+- **Content-Driven:** Portfolio data is typed locally, no database required.
+- **Performance:** SSR with Vite and Nitro for fast load times.
+- **Accessible:** WCAG-compliant components and navigation.
+- **Offline Support:** Installable as a PWA with cached assets.
 
-- **Project Case Studies:** Evidence-backed insights with architecture diagrams.
-- **Blog:** MDX articles with tag filtering and reading metadata.
-- **Resume Viewer:** In-app HTML/PDF viewer with zoom and paper/dark modes.
-- **Navigation:** Command palette (Ctrl+K), shareable links, and history-aware scrolling.
-- **Performance:** SSR-ready, offline support via service worker, and theme persistence.
+### Getting Started
 
-## Technology Stack
-
-- **Application:** React 19, TanStack Start/Router.
-- **Styling:** Tailwind CSS 4.
-- **Content:** TypeScript data and MDX.
-- **Quality:** Biome, Vitest, Testing Library.
+```bash
+bun install --frozen-lockfile
+bun run dev
+```
