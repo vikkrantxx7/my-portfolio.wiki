@@ -1,6 +1,2 @@
 - [[Home|Home]]
 - [[Architecture|Architecture]]
-- [[Content Structure|Content-Structure]]
-- [[Configuration|Configuration]]
-- [[Contributing|Contributing]]
-- [[For Agents|For-Agents]]
